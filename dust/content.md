@@ -31,6 +31,7 @@ Patrick Walker, Founder & Creative Director
 - [Varoom](varoom/) 2008
 - [Water Garden City](water-garden-city/) 2008
 - [Broken & Breaking Ground](broken-and-breaking-ground/) 2008
+- [Fat Back](fat-back/) 2007
 - [Fear of a Black Planet](fear-of-a-black-planet/) 2006
 - [Bitter Sweet](bitter-sweet/) 2006
 - [Deichniúr Fear](deichniur-fear/) 2006
