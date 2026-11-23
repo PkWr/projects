@@ -14,7 +14,7 @@ Flat Black, 2007
 
 ## Summary
 
-Fat Back, a set of black and white illustrations by Michael Marston for the Flat Black exhibition in 2007, built from bold outlines, anatomical engravings and zips.
+Fat Back, a set of black and white illustrations by Fine & Dandy (dust & Mick Marston) for the Flat Black exhibition in 2007, built from bold outlines, anatomical engravings and zips, and featuring lyrics from Venus in Furs by The Velvet Underground.
 
 ## Details
 
@@ -22,8 +22,8 @@ Fat Back, a set of black and white illustrations by Michael Marston for the Flat
 |---|---|
 | Year | 2007 |
 | Exhibition | Flat Black |
-| Illustrator | Michael Marston |
-| Studio | dust |
+| Credit | Fine & Dandy (dust & Mick Marston) |
+| Featuring lyrics from | Venus in Furs by The Velvet Underground |
 
 ## Images
 
