@@ -41,4 +41,5 @@ His practice moves between typography, print and code: printmaking badly on purp
 
 ## Elsewhere
 
+- [Curriculum vitae](cv/)
 - [LinkedIn](https://www.linkedin.com/in/dustcollective/)
