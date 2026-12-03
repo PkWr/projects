@@ -521,6 +521,13 @@
       }
     }
 
+    // opt-in: "panelOpen": true in a page's data keeps the info panel pinned open on load (desktop only; text-led pages such as the CV)
+    if (data.panelOpen && !carried && !window.matchMedia("(max-width: 860px)").matches) {
+      root.classList.add("no-anim");
+      setPanel(true, true);
+      requestAnimationFrame(() => requestAnimationFrame(() => root.classList.remove("no-anim")));
+    }
+
     // swipe
     let x0 = null;
     stage.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, { passive: true });
