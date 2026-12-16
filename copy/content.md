@@ -25,7 +25,7 @@ Copy explores reproduction and manipulation: the photostat camera and the photoc
 
 Images are added in the browser and never uploaded. The parameters cover paste-up strips, halftone screens, paper stock, photostat and photocopier processes, and motion timing, and are adjusted by trial and iteration. Settings can be saved, exported or shared as links.
 
-The stage fits the browser window, a 1080 × 1920 phone size or a custom size, so Copy can fill any screen, including the Igloo. It builds on an engine from Jeff, the exhibition promotion tooling, and follows [Spot](../spot/) for screen sizes and controls.
+The stage fits the browser window, a 1080 × 1920 phone size or a custom size, so Copy can fill any screen, including the Igloo. It follows [Spot](../spot/) for screen sizes and controls.
 
 Copy began as Fotostat, and was renamed in December 2026. It is planned as the basis of a short outreach session in which students photocopy, then use the tooling to remix and reimagine what they made, moving from the mechanical to the digital.
 
