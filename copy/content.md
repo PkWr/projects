@@ -13,17 +13,19 @@ tags: [project-pages]
 
 *Research & teaching*
 
-Image-display tooling, 2026
+Paste-up collage tooling, 2026
 
 ## Summary
 
-Copy is image-display tooling that runs in a web browser. It turns photographs into strips and halftone dots, on any screen from a phone to the Igloo Immersive Suite.
+Copy is tooling for making paste-up collages with screen tones and copier effects. It runs in a web browser, on any screen.
 
 ## Description
 
-Copy takes uploaded images and shows them as moving strips or halftone dots, with no brand elements or text on screen, and lets a result be saved. It was spun out of the exhibition promotion tooling, so that the dots, stripes, uploads and saving could live in one standalone page.
+Copy explores reproduction and manipulation: the photostat camera and the photocopier, and the iterative paste-up of copies, set in motion. A photostat was a photographic copy made in a design studio; a photocopy is high-contrast and loses detail with each generation.
 
-It is built to fill whatever screen it is given, including the six walls of the Igloo. Its look follows [Spot](../spot/), the tooling it sits beside.
+Images are added in the browser and never uploaded. Settings cover paste-up strips, halftone screens, paper stock, photostat and photocopier effects, and motion timing. Looks can be saved, exported or shared as links.
+
+The stage fits the browser window, a 1080 × 1920 phone size or a custom size, so Copy can fill any screen, including the Igloo. It builds on an engine from Jeff, the exhibition promotion tooling, and follows [Spot](../spot/) for screen sizes and controls.
 
 Copy began as Fotostat, and was renamed in December 2026. It is planned as the basis of a short outreach session in which students photocopy, then use the tooling to remix and reimagine what they made, moving from the mechanical to the digital.
 
@@ -31,7 +33,7 @@ Copy began as Fotostat, and was renamed in December 2026. It is planned as the b
 
 | | |
 |---|---|
-| Type | Image-display tooling |
+| Type | Paste-up collage tooling |
 | Year | 2026 |
 | Author | Patrick Walker |
 | Part of | GD v/x AI |
