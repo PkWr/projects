@@ -397,6 +397,10 @@ ul.plain li { padding: 9px 0; border-bottom: 1px solid var(--rule); line-height:
 }
 .menu .menu-label { font-size: 24px; font-weight: 300; letter-spacing: -0.02em; line-height: 1.05; }
 .menu .menu-meta { font-size: 12px; color: var(--muted); }
+.menu li.menu-group { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 10px 0; }
+.menu .menu-names { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 0.3em; }
+.menu .menu-names a { display: inline; padding: 0; margin: 0; }
+.menu .menu-sep { font-size: 24px; font-weight: 300; line-height: 1.05; color: var(--muted); }
 .menu a.ext .menu-label::after { content: " \2197"; font-size: 16px; }
 .menu a:hover .menu-label, .menu a:focus-visible .menu-label { font-style: normal; }  /* hover: italic to upright */
 .menu a:focus-visible { outline: 1px solid var(--ink); outline-offset: 2px; }

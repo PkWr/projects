@@ -42,7 +42,7 @@
   // Text can live in a Markdown file next to the page (copied from Obsidian); it overrides the built-in text.
   if (data.content) await applyMarkdown(data, data.content);
   if (data.pool) {
-    const pooled = await gatherPool(data.menu || [], data.poolPerProject);
+    const pooled = await gatherPool((data.menu || []).flatMap(m => m.group || [m]), data.poolPerProject);
     // fall back to the page's own "slides" if the projects can't be read
     // (e.g. when index.html is opened straight from disk rather than via a web server)
     if (pooled.length) data.slides = pooled;
@@ -233,6 +233,18 @@
         sec.classList.add("menu");
         const ul = el("ul");
         s.menu.forEach(m => {
+          if (m.group) {   // several projects on one wrapped line, one shared date: Copy / Form / Spot  2026
+            const names = el("span", { class: "menu-names" });
+            m.group.forEach((g, i) => {
+              const a = el("a", { href: g.href }, el("span", { class: "menu-label" }, ...lines(g.label)));
+              a.dataset.project = g.href;
+              menuLinks.push(a);
+              if (i) names.append(el("span", { class: "menu-sep", "aria-hidden": "true" }, "/"));
+              names.append(a);
+            });
+            ul.append(el("li", { class: "menu-group" }, names, m.meta ? el("span", { class: "menu-meta" }, m.meta) : ""));
+            return;
+          }
           const ext = isExternal(m.href);   // other sites open in a new tab, marked with an arrow
           const a = el("a", ext ? { href: m.href, target: "_blank", rel: "noopener", class: "ext" } : { href: m.href },
             el("span", { class: "menu-label" }, ...lines(m.label)), m.meta ? el("span", { class: "menu-meta" }, m.meta) : "");
@@ -679,6 +691,10 @@
         const item = m[1].trim();
         let l;
         if ((l = item.match(/^Related:\s*\[(.+?)\]\((.+?)\)/i))) (sec.related = sec.related || []).push({ label: l[1], href: l[2] });
+        else if (/projects|research|teaching|themes|dust|pkwr/i.test(sec.title) && (l = item.match(/^((?:\[[^\]]+\]\([^)]+\)\s*\/\s*)+\[[^\]]+\]\([^)]+\))\s*(.*)$/))) {
+          const group = [...l[1].matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(x => ({ label: x[1], href: x[2] }));
+          (sec.menu = sec.menu || []).push({ group, meta: l[2].trim() });
+        }
         else if ((l = item.match(/^\[(.+?)\]\((.+?)\)\s*(.*)$/))) {
           if (/projects|research|teaching|themes|dust|pkwr/i.test(sec.title)) (sec.menu = sec.menu || []).push({ label: l[1], href: l[2], meta: l[3].trim() });
           else (sec.links = sec.links || []).push({ label: l[1], href: l[2] });
