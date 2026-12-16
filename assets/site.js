@@ -67,7 +67,7 @@
             ...s,
             // live pieces join the home rotation for a few seconds each
             ...(s.type === "embed" ? { duration: s.homeDuration || 8000 } : {}),
-            src: s.type === "embed" ? s.src : (Array.isArray(s.src) ? s.src.map(x => new URL(x, base).href) : new URL(s.src, base).href),
+            src: s.type === "embed" ? (s.homeSrc || s.src) : (Array.isArray(s.src) ? s.src.map(x => new URL(x, base).href) : new URL(s.src, base).href),
             caption: m.label + (m.meta ? ", " + m.meta : ""),
             // keep a photo credit from the project page's caption, if it has one
             credit: /^(photo(graph(y|er|s))?|image|credit)s?\s*:/i.test(s.caption || "") ? s.caption : "",
