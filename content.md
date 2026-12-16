@@ -9,7 +9,7 @@ tags: [project-pages]
 
 # PkWr
 
-Designer, educator and maker, Sheffield
+Maker, Sheffield
 
 ## Projects
 
