@@ -44,6 +44,6 @@ Copy began as Fotostat, and was renamed in December 2026. It is planned as the b
 
 ## Links
 
-- [Live: Copy](https://copy.pkwr.co/?build)
+- [Live: Copy](https://copy.pkwr.co/?demo)
 - Related: [Spot](../spot/)
 - Related: [GD v/x AI](../gd-vx-ai/)
