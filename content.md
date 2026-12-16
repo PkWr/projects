@@ -23,6 +23,7 @@ Designer, educator and maker, Sheffield
 - [GD v/x AI](gd-vx-ai/) 2025–27
 - [Spot](spot/) 2026
 - [Form](form/) 2026
+- [Copy](copy/) 2026
 
 ## Themes
 

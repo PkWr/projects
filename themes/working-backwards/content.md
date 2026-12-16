@@ -21,10 +21,13 @@ In 2023 that meant three pieces, each made as an invitation to a specific event:
 
 [Form](../../form/) (2026) runs the method from print and back to print. A printed book becomes a rule explored in code, and the physical rendering, a printed, folded and bound A5 book, is handed to the reader.
 
+[Copy](../../copy/) (2026) starts from the photocopier. Images made mechanically are remixed in code into strips and halftone dots, then shown on any screen from a phone to the Igloo, moving between the mechanical and the digital.
+
 ## Projects
 
 - [Foxes](../../foxes/) 2023
 - [Ode to Day & Kirby](../../day-and-kirby/) 2023
 - [From the Crypts of Fuchs to the Folds of Schwalbe](../../schwalbe/) 2023
 - [Concrete](../../concrete/) 2025
+- [Copy](../../copy/) 2026
 - [Form](../../form/) 2026
