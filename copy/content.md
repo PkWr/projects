@@ -42,6 +42,6 @@ The stage fits the browser window, a 1080 × 1920 phone size or a custom size, s
 
 ## Links
 
-- [Live: Copy](https://copy.pkwr.co/?demo)
+- [Live: Copy](https://copy.pkwr.co/?build=1)
 - Related: [Spot](../spot/)
 - Related: [GD v/x AI](../gd-vx-ai/)
