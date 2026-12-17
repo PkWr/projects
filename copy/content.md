@@ -21,7 +21,7 @@ Copy is tooling for exploring reproduction and paste-up as a process. It runs in
 
 ## Description
 
-Copy explores reproduction and manipulation: the photostat camera and the photocopier, and the iterative paste-up of copies, set in motion. A photostat was a photographic copy made in a design studio; a photocopy is high-contrast and loses detail with each generation.
+Copy explores reproduction and manipulation: the photostat camera and the photocopier, and the iterative paste-up of copies, set in motion. A photostat is a photographic copy; a photocopy is high-contrast and loses detail with each generation.
 
 Images are added in the browser and never uploaded. The parameters cover paste-up strips, halftone screens, paper stock, photostat and photocopier processes, and motion timing, and are adjusted by trial and iteration. Settings can be saved, exported or shared as links.
 
